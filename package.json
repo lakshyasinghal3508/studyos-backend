@@ -2,6 +2,7 @@
   "name": "studyos-backend",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "StudyOS Express + PostgreSQL backend API",
   "main": "src/server.js",
   "scripts": {
